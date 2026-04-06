@@ -24,6 +24,8 @@
 </div>
 
 ## 🎉News
+- **[2026/4]** Our paper is accepted by ACL 2026 as Main Conference Paper.
+
 - **[2025/12]** We release both the paper and code for SCOPE.
 
 ---
